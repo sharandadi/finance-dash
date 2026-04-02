@@ -1,0 +1,282 @@
+[
+  {
+    "id": "t001",
+    "date": "2025-10-05",
+    "description": "Monthly Rent",
+    "category": "Housing",
+    "type": "expense",
+    "amount": 1500
+  },
+  {
+    "id": "t002",
+    "date": "2025-10-10",
+    "description": "Grocery Store",
+    "category": "Food",
+    "type": "expense",
+    "amount": 210
+  },
+  {
+    "id": "t003",
+    "date": "2025-10-15",
+    "description": "Salary - October",
+    "category": "Salary",
+    "type": "income",
+    "amount": 5200
+  },
+  {
+    "id": "t004",
+    "date": "2025-10-18",
+    "description": "Uber Rides",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 45
+  },
+  {
+    "id": "t005",
+    "date": "2025-10-22",
+    "description": "Netflix Subscription",
+    "category": "Entertainment",
+    "type": "expense",
+    "amount": 18
+  },
+  {
+    "id": "t006",
+    "date": "2025-10-28",
+    "description": "Electricity Bill",
+    "category": "Utilities",
+    "type": "expense",
+    "amount": 95
+  },
+  {
+    "id": "t007",
+    "date": "2025-11-01",
+    "description": "Freelance Project - Website",
+    "category": "Freelance",
+    "type": "income",
+    "amount": 1200
+  },
+  {
+    "id": "t008",
+    "date": "2025-11-05",
+    "description": "Monthly Rent",
+    "category": "Housing",
+    "type": "expense",
+    "amount": 1500
+  },
+  {
+    "id": "t009",
+    "date": "2025-11-08",
+    "description": "Restaurant Dinner",
+    "category": "Food",
+    "type": "expense",
+    "amount": 78
+  },
+  {
+    "id": "t010",
+    "date": "2025-11-12",
+    "description": "Doctor Visit",
+    "category": "Health",
+    "type": "expense",
+    "amount": 130
+  },
+  {
+    "id": "t011",
+    "date": "2025-11-15",
+    "description": "Salary - November",
+    "category": "Salary",
+    "type": "income",
+    "amount": 5200
+  },
+  {
+    "id": "t012",
+    "date": "2025-11-20",
+    "description": "Spotify Premium",
+    "category": "Entertainment",
+    "type": "expense",
+    "amount": 12
+  },
+  {
+    "id": "t013",
+    "date": "2025-11-25",
+    "description": "Internet Bill",
+    "category": "Utilities",
+    "type": "expense",
+    "amount": 60
+  },
+  {
+    "id": "t014",
+    "date": "2025-12-02",
+    "description": "Monthly Rent",
+    "category": "Housing",
+    "type": "expense",
+    "amount": 1500
+  },
+  {
+    "id": "t015",
+    "date": "2025-12-05",
+    "description": "Grocery Store",
+    "category": "Food",
+    "type": "expense",
+    "amount": 189
+  },
+  {
+    "id": "t016",
+    "date": "2025-12-10",
+    "description": "Freelance Project - App Design",
+    "category": "Freelance",
+    "type": "income",
+    "amount": 800
+  },
+  {
+    "id": "t017",
+    "date": "2025-12-15",
+    "description": "Salary - December",
+    "category": "Salary",
+    "type": "income",
+    "amount": 5200
+  },
+  {
+    "id": "t018",
+    "date": "2025-12-20",
+    "description": "Holiday Shopping",
+    "category": "Entertainment",
+    "type": "expense",
+    "amount": 340
+  },
+  {
+    "id": "t019",
+    "date": "2025-12-27",
+    "description": "Gas Station",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 55
+  },
+  {
+    "id": "t020",
+    "date": "2026-01-03",
+    "description": "Monthly Rent",
+    "category": "Housing",
+    "type": "expense",
+    "amount": 1500
+  },
+  {
+    "id": "t021",
+    "date": "2026-01-07",
+    "description": "Gym Membership",
+    "category": "Health",
+    "type": "expense",
+    "amount": 50
+  },
+  {
+    "id": "t022",
+    "date": "2026-01-15",
+    "description": "Salary - January",
+    "category": "Salary",
+    "type": "income",
+    "amount": 5200
+  },
+  {
+    "id": "t023",
+    "date": "2026-01-18",
+    "description": "Grocery Store",
+    "category": "Food",
+    "type": "expense",
+    "amount": 230
+  },
+  {
+    "id": "t024",
+    "date": "2026-01-25",
+    "description": "Electricity Bill",
+    "category": "Utilities",
+    "type": "expense",
+    "amount": 110
+  },
+  {
+    "id": "t025",
+    "date": "2026-02-01",
+    "description": "Monthly Rent",
+    "category": "Housing",
+    "type": "expense",
+    "amount": 1500
+  },
+  {
+    "id": "t026",
+    "date": "2026-02-05",
+    "description": "Freelance - UI Consulting",
+    "category": "Freelance",
+    "type": "income",
+    "amount": 950
+  },
+  {
+    "id": "t027",
+    "date": "2026-02-10",
+    "description": "Restaurant Brunch",
+    "category": "Food",
+    "type": "expense",
+    "amount": 62
+  },
+  {
+    "id": "t028",
+    "date": "2026-02-15",
+    "description": "Salary - February",
+    "category": "Salary",
+    "type": "income",
+    "amount": 5200
+  },
+  {
+    "id": "t029",
+    "date": "2026-02-20",
+    "description": "Bus Pass",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 40
+  },
+  {
+    "id": "t030",
+    "date": "2026-03-03",
+    "description": "Monthly Rent",
+    "category": "Housing",
+    "type": "expense",
+    "amount": 1500
+  },
+  {
+    "id": "t031",
+    "date": "2026-03-08",
+    "description": "Grocery Store",
+    "category": "Food",
+    "type": "expense",
+    "amount": 175
+  },
+  {
+    "id": "t032",
+    "date": "2026-03-12",
+    "description": "Freelance - Data Dashboard",
+    "category": "Freelance",
+    "type": "income",
+    "amount": 1400
+  },
+  {
+    "id": "t033",
+    "date": "2026-03-15",
+    "description": "Salary - March",
+    "category": "Salary",
+    "type": "income",
+    "amount": 5200
+  },
+  {
+    "id": "t034",
+    "date": "2026-03-22",
+    "description": "Internet Bill",
+    "category": "Utilities",
+    "type": "expense",
+    "amount": 60
+  },
+  {
+    "id": "t035",
+    "date": "2026-03-28",
+    "description": "Concert Tickets",
+    "category": "Entertainment",
+    "type": "expense",
+    "amount": 120
+  }
+]
