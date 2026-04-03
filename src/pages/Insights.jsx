@@ -5,11 +5,13 @@ import {
   Trophy, TrendingDown, TrendingUp, BarChart2, Download, FileJson
 } from 'lucide-react';
 import useStore from '../store/useStore';
+import SpendingHeatmap from '../components/SpendingHeatmap';
+import GoalTracker from '../components/GoalTracker';
 import clsx from 'clsx';
 
 const pageVariants = {
   hidden: { opacity: 0, y: 10 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.2 } },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.3 } },
 };
 
 const cardVariants = {
@@ -28,7 +30,8 @@ function InsightCard({ icon: Icon, iconColor, iconBg, label, value, subtitle, in
       variants={cardVariants}
       initial="hidden"
       animate="visible"
-      className="card p-5 flex gap-4"
+      whileHover={{ y: -3, boxShadow: '0 8px 25px -4px rgba(0,0,0,0.1)' }}
+      className="card p-5 flex gap-4 cursor-default"
     >
       <div className={clsx('flex items-center justify-center w-12 h-12 rounded-xl shrink-0', iconBg)}>
         <Icon size={22} className={iconColor} strokeWidth={2} />
@@ -46,7 +49,7 @@ export default function Insights() {
   const transactions = useStore((s) => s.transactions);
 
   const insights = useMemo(() => {
-    const now = new Date(2026, 2, 31); // treat Mar 2026 as "this month" matching mock data
+    const now = new Date(2026, 2, 31);
     const thisMonthStart = startOfMonth(now);
     const thisMonthEnd = endOfMonth(now);
     const lastMonthStart = startOfMonth(subMonths(now, 1));
@@ -54,14 +57,12 @@ export default function Insights() {
 
     const expenses = transactions.filter((t) => t.type === 'expense');
 
-    // Highest spending category
     const catMap = {};
     expenses.forEach((tx) => {
       catMap[tx.category] = (catMap[tx.category] || 0) + tx.amount;
     });
     const topCategory = Object.entries(catMap).sort((a, b) => b[1] - a[1])[0];
 
-    // Monthly comparison
     const thisMonthExpenses = expenses
       .filter((tx) => isWithinInterval(parseISO(tx.date), { start: thisMonthStart, end: thisMonthEnd }))
       .reduce((s, tx) => s + tx.amount, 0);
@@ -72,7 +73,6 @@ export default function Insights() {
       ? (((thisMonthExpenses - lastMonthExpenses) / lastMonthExpenses) * 100).toFixed(1)
       : null;
 
-    // Average monthly expense
     const monthTotals = {};
     expenses.forEach((tx) => {
       const m = tx.date.slice(0, 7);
@@ -81,7 +81,6 @@ export default function Insights() {
     const months = Object.values(monthTotals);
     const avgMonthly = months.length > 0 ? months.reduce((s, v) => s + v, 0) / months.length : 0;
 
-    // Top income source
     const incomeSourceMap = {};
     transactions.filter((t) => t.type === 'income').forEach((tx) => {
       incomeSourceMap[tx.category] = (incomeSourceMap[tx.category] || 0) + tx.amount;
@@ -186,6 +185,16 @@ export default function Insights() {
             subtitle="Cumulative income from this source"
           />
         )}
+      </div>
+
+      {/* Heatmap + Goal Tracker */}
+      <div className="grid grid-cols-1 lg:grid-cols-5 gap-4">
+        <div className="lg:col-span-3">
+          <SpendingHeatmap />
+        </div>
+        <div className="lg:col-span-2">
+          <GoalTracker />
+        </div>
       </div>
     </motion.div>
   );

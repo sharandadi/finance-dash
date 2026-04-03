@@ -3,8 +3,8 @@ import { persist } from 'zustand/middleware';
 import { mockApi } from '../api/mockApi';
 
 const CATEGORIES = [
-  'Housing', 'Food', 'Transport', 'Health',
-  'Utilities', 'Entertainment', 'Salary', 'Freelance', 'Other'
+  'Payroll', 'Software', 'Marketing', 'Legal & Compliance',
+  'Office', 'Travel & Meals', 'Sales Revenue', 'Investment / Funding', 'Other'
 ];
 
 const useStore = create(

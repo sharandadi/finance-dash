@@ -51,10 +51,17 @@ export default function ExpenseBreakdownChart() {
 
   if (allCategoryData.length === 0) {
     return (
-      <div className="card p-5 h-[296px] flex flex-col items-center justify-center text-center">
-        <h2 className="text-base font-semibold text-gray-900 dark:text-white mb-2">Expense Breakdown</h2>
+    <div className="card h-full p-6 pb-2 min-h-[350px] flex flex-col">
+      <div className="flex items-center gap-3 mb-6 shrink-0">
+        <div className="p-2 bg-rose-100 dark:bg-rose-900/30 text-rose-600 dark:text-rose-400 rounded-xl">
+          <PieChartIcon size={20} />
+        </div>
+        <h3 className="text-lg font-bold text-gray-900 dark:text-white">OpEx Breakdown</h3>
+      </div>
+      <div className="flex-1 flex flex-col items-center justify-center text-center">
         <p className="text-sm text-gray-500 dark:text-gray-400">Add expenses to see categories.</p>
       </div>
+    </div>
     );
   }
 

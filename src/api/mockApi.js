@@ -1,6 +1,6 @@
 import initialTransactions from '../data/transactions.json';
 
-const DB_KEY = 'findash-mock-db';
+const DB_KEY = 'findash-business-db-v1';
 
 // Helper to simulate network latency
 const delay = (ms) => new Promise(resolve => setTimeout(resolve, ms));

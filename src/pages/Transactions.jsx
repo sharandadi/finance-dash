@@ -23,7 +23,7 @@ export default function Transactions() {
   const [editingTx, setEditingTx] = useState(null);
 
   const filtered = useMemo(() => {
-    return transactions
+    const list = transactions
       .filter((tx) => {
         const q = search.toLowerCase();
         const matchesSearch = !q || tx.description.toLowerCase().includes(q) || tx.category.toLowerCase().includes(q);

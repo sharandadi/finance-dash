@@ -18,17 +18,25 @@ export default function AppLayout() {
 
   if (isLoading) {
     return (
-      <div className="flex min-h-screen items-center justify-center bg-gray-50 dark:bg-gray-950">
-        <div className="flex flex-col items-center gap-3">
-          <Loader2 size={40} className="text-brand-600 animate-spin" />
-          <p className="text-sm font-semibold text-gray-500 dark:text-gray-400 animate-pulse">Loading dashboard...</p>
+      <div className="flex min-h-screen items-center justify-center bg-[#f8fafc] dark:bg-[#0a0a0f]">
+        <div className="flex flex-col items-center gap-4">
+          <div className="relative">
+            <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-brand-400 to-accent-500 flex items-center justify-center shadow-glow">
+              <span className="text-white font-extrabold text-xl">F</span>
+            </div>
+            <Loader2 size={56} className="absolute inset-0 text-brand-400/40 animate-spin" />
+          </div>
+          <div className="text-center">
+            <p className="text-sm font-bold text-gray-900 dark:text-white">FinDash</p>
+            <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">Loading your dashboard...</p>
+          </div>
         </div>
       </div>
     );
   }
 
   return (
-    <div className="flex min-h-screen bg-gray-50 dark:bg-gray-950">
+    <div className="flex min-h-screen">
       <CommandPalette />
       <Sidebar />
       <div className="flex-1 flex flex-col min-w-0">
